@@ -1,10 +1,76 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Woncent</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Woncent Studios</title>
+<meta name="description" content="Tiny digital things for very human moments. Explore Web It Up and Bside by Woncent Studios.">
+<link rel="icon" href="logo.webp">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-</body>
-</html>
+<body id="top">
+<header>
+<a class="brand" href="#top"><img src="logo.webp" alt="">₩cent Studios</a>
+<nav><a href="#work">our work</a><a href="#about">about us</a><a class="support" href="#support">support ♡</a></nav>
+</header>
+<main>
+<section class="hero">
+<div>
+<h1>tiny digital<br>things for very<br><em>human</em> moments.</h1>
+<a class="cta" href="#work">see what we’re building <span>↓</span></a>
+</div>
+<div class="art" aria-hidden="true">
+<div class="orbit"></div><div class="coin"><img src="logo.webp" alt=""></div>
+<div class="orbit front"></div><i></i><i></i><i></i>
+</div>
+</section>
+<section id="work">
+<h2>our work<span>.</span></h2>
+<div class="products">
+<article>
+<button aria-haspopup="dialog" data-app="web">
+<span class="poster web" aria-hidden="true"><span class="window"><b>● ● ●</b><span class="threads"></span></span><span class="pointer"></span></span>
+<strong>Web It Up <span>↗</span></strong>Chrome extension
+</button>
+<dialog id="web">
+<form method="dialog"><button aria-label="Close">×</button></form>
+<h2>Web It Up</h2><p>A Chrome extension for the moments when you’d rather be slinging webs than sitting through another meeting.</p>
+<a href="https://www.instagram.com/woncentstudios/">watch it in action on Instagram ↗</a>
+</dialog>
+</article>
+<article>
+<button aria-haspopup="dialog" data-app="bside">
+<span class="poster photo" aria-hidden="true"><span class="camera"><b>Bside</b><span class="lens"></span></span></span>
+<strong>Bside <span>↗</span></strong>Camera app · Coming soon to iOS and Android
+</button>
+<dialog id="bside">
+<form method="dialog"><button aria-label="Close">×</button></form>
+<h2>Bside</h2><p>Our camera app is coming to iPhone and Android. We’ll share the first photos and launch news on Instagram.</p>
+<a href="https://www.instagram.com/woncentstudios/">follow Bside updates ↗</a>
+</dialog>
+</article>
+</div>
+</section>
+<section id="about">
+<h2>about us<span>.</span></h2>
+<p>We’re two Korean women building apps together. So far, we’ve made a way to play during long meetings and a camera for the moments in between.</p>
+<div><a href="https://www.instagram.com/korean_but_strange/">@korean_but_strange</a> + <a href="https://www.instagram.com/siaspatchnotes/">@siaspatchnotes</a></div>
+</section>
+<section id="support">
+<h2>spare a cent?</h2>
+<p>Want to help us keep building? Share an app with a friend or tell us what you’d love to see next.</p>
+<!-- Add the studio’s hosted tip link here when ready. -->
+<a class="cta" href="https://www.instagram.com/woncentstudios/">say hi on Instagram <span>↗</span></a>
+</section>
+</main>
+<footer>© Woncent Studios <a href="#top">back to top ↑</a></footer>
+<script>
+for (const button of document.querySelectorAll('[data-app]')) {
+  const panel = document.getElementById(button.dataset.app)
+  button.onclick = () => panel.showModal()
+  panel.onclick = event => {
+    if (event.target === panel && !panel.matches(':hover')) panel.close()
+  }
+}
+</script>
+</body></html>
