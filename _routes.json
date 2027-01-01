@@ -5,7 +5,9 @@
     "/privacy",
     "/privacy/",
     "/bside/",
-    "/bside/privacy/"
+    "/bside/privacy/",
+    "/web-it-up/",
+    "/web-it-up/privacy/"
   ],
   "exclude": []
 }
